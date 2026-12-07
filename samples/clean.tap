@@ -1,0 +1,6 @@
+TAP version 14
+1..3
+# smoke suite
+ok 1 - parses version
+ok 2 - checks plan
+not ok 3 - pending feature # TODO implement later
